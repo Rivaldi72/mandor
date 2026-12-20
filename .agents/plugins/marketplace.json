@@ -1,0 +1,19 @@
+{
+  "name": "mandor",
+  "interface": {
+    "displayName": "mandor"
+  },
+  "plugins": [
+    {
+      "name": "mandor",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

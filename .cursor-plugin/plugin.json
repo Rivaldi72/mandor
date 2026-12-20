@@ -1,0 +1,22 @@
+{
+  "name": "mandor",
+  "displayName": "mandor",
+  "description": "Model-agnostic multi-agent orchestration skill. Keeps the coordinator context clean by delegating read, edit, and verify work to tiered specialist workers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rivaldi Aliando"
+  },
+  "homepage": "https://github.com/Rivaldi72/mandor",
+  "repository": "https://github.com/Rivaldi72/mandor",
+  "license": "MIT",
+  "keywords": [
+    "multi-agent",
+    "orchestration",
+    "subagents",
+    "context-management",
+    "agent-skills",
+    "workflow"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

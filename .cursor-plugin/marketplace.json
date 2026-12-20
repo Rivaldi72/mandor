@@ -1,0 +1,16 @@
+{
+  "name": "mandor",
+  "owner": {
+    "name": "Rivaldi Aliando"
+  },
+  "metadata": {
+    "description": "The mandor plugin for Cursor. Model-agnostic multi-agent orchestration protocol for coding agents."
+  },
+  "plugins": [
+    {
+      "name": "mandor",
+      "source": ".",
+      "description": "Model-agnostic multi-agent orchestration skill. Keeps the coordinator context clean by delegating read, edit, and verify work to tiered specialist workers."
+    }
+  ]
+}

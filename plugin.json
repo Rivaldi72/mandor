@@ -1,0 +1,5 @@
+{
+  "name": "mandor",
+  "version": "1.0.0",
+  "description": "Model-agnostic multi-agent orchestration skill. Keeps the coordinator context clean by delegating read, edit, and verify work to tiered specialist workers."
+}
